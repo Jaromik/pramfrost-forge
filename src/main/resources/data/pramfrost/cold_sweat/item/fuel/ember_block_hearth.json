@@ -1,0 +1,9 @@
+{
+ "type": "hearth",
+ "fuel": 720,
+ "item": {
+  "items": [
+   "pramfrost:ember_block"
+  ]
+ }
+}

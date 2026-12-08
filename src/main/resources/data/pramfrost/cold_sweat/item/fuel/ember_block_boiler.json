@@ -1,0 +1,9 @@
+{
+ "type": "boiler",
+ "fuel": 720,
+ "item": {
+  "items": [
+   "pramfrost:ember_block"
+  ]
+ }
+}

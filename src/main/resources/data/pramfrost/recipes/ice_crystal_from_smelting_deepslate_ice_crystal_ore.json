@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:smelting",
+ "category": "misc",
+ "ingredient": {
+  "item": "pramfrost:deepslate_ice_crystal_ore"
+ },
+ "result": "pramfrost:ice_crystal",
+ "experience": 0.7,
+ "cookingtime": 200
+}

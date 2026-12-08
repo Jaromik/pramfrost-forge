@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "AAA",
+  "ACA",
+  "AAA"
+ ],
+ "key": {
+  "A": {
+   "item": "minecraft:arrow"
+  },
+  "C": {
+   "item": "pramfrost:ice_crystal"
+  }
+ },
+ "result": {
+  "item": "pramfrost:ice_arrow",
+  "count": 8
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "conditions": [
+  {
+   "type": "forge:mod_loaded",
+   "modid": "cold_sweat"
+  }
+ ],
+ "parent": "pramfrost:root",
+ "display": {
+  "icon": {
+   "item": "pramfrost:hand_warmer"
+  },
+  "title": {
+   "translate": "advancements.pramfrost.hot_potato.title"
+  },
+  "description": {
+   "translate": "advancements.pramfrost.hot_potato.description"
+  },
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": true,
+  "hidden": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ]
+}

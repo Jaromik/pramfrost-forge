@@ -1,0 +1,42 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+license = "MIT"
+
+[[mods]]
+modId = "pramfrost"
+version = "${mod_version}"
+displayName = "pRAMfrost: Frost & Ember"
+authors = "Šimon (pRAMcraft)"
+credits = "Code and textures written with the help of Claude (Anthropic AI). Made for the pRAMcraft winter modpack."
+logoFile = "pramfrost_icon.png"
+description = '''
+Two new ores for snowy worlds – Ice Crystal and Ember Shard – with tools, arrows,
+decorations and the Heart of Spring: a beacon-like pyramid block that drives winter
+away in a radius around it.
+RECOMMENDED: install Cold Sweat – it unlocks the Hand Warmer and makes ember and the Heart of Spring keep you warm.
+
+Dvě nové rudy pro zasněžené světy – ledový krystal a žhavec – s nástroji, šípy,
+dekoracemi a Jarním srdcem, které v okolí zahání zimu.
+DOPORUČENO: nainstaluj Cold Sweat – odemkne ohřívací kamínek a teplo žhavce i Jarního srdce.
+'''
+
+[[dependencies.pramfrost]]
+modId = "forge"
+mandatory = true
+versionRange = "[47,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.pramfrost]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1,1.20.2)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.pramfrost]]
+modId = "cold_sweat"
+mandatory = false
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"

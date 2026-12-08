@@ -1,0 +1,14 @@
+{
+ "item": {
+  "items": [
+   "pramfrost:hand_warmer"
+  ]
+ },
+ "slots": [
+  "hand",
+  "hotbar"
+ ],
+ "temperature": 0.008,
+ "trait": "core",
+ "max_effect": 15
+}

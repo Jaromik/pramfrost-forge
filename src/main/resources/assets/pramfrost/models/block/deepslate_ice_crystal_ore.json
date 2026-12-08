@@ -1,0 +1,89 @@
+{
+ "parent": "block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "particle": "minecraft:block/deepslate",
+  "side": "minecraft:block/deepslate",
+  "end": "minecraft:block/deepslate_top",
+  "overlay": "pramfrost:block/ice_crystal_ore_overlay"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "north": {
+     "texture": "#side",
+     "cullface": "north"
+    },
+    "south": {
+     "texture": "#side",
+     "cullface": "south"
+    },
+    "west": {
+     "texture": "#side",
+     "cullface": "west"
+    },
+    "east": {
+     "texture": "#side",
+     "cullface": "east"
+    },
+    "up": {
+     "texture": "#end",
+     "cullface": "up"
+    },
+    "down": {
+     "texture": "#end",
+     "cullface": "down"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "shade": false,
+   "faces": {
+    "down": {
+     "texture": "#overlay",
+     "cullface": "down"
+    },
+    "up": {
+     "texture": "#overlay",
+     "cullface": "up"
+    },
+    "north": {
+     "texture": "#overlay",
+     "cullface": "north"
+    },
+    "south": {
+     "texture": "#overlay",
+     "cullface": "south"
+    },
+    "west": {
+     "texture": "#overlay",
+     "cullface": "west"
+    },
+    "east": {
+     "texture": "#overlay",
+     "cullface": "east"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "parent": "pramfrost:root",
+ "display": {
+  "icon": {
+   "item": "pramfrost:ember_arrow"
+  },
+  "title": {
+   "translate": "advancements.pramfrost.fire_brigade.title"
+  },
+  "description": {
+   "translate": "advancements.pramfrost.fire_brigade.description"
+  },
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": true,
+  "hidden": false
+ },
+ "criteria": {
+  "hit": {
+   "trigger": "minecraft:player_hurt_entity",
+   "conditions": {
+    "damage": {
+     "type": {
+      "direct_entity": {
+       "type": "pramfrost:ember_arrow"
+      }
+     }
+    }
+   }
+  }
+ },
+ "requirements": [
+  [
+   "hit"
+  ]
+ ]
+}

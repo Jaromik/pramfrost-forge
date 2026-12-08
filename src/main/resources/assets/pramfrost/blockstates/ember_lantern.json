@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "hanging=false": {
+   "model": "pramfrost:block/ember_lantern"
+  },
+  "hanging=true": {
+   "model": "pramfrost:block/ember_lantern_hanging"
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "conditions": [
+  {
+   "type": "forge:mod_loaded",
+   "modid": "cold_sweat"
+  }
+ ],
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " E ",
+  "WEW"
+ ],
+ "key": {
+  "E": {
+   "item": "pramfrost:ember_shard"
+  },
+  "W": {
+   "tag": "minecraft:wool"
+  }
+ },
+ "result": {
+  "item": "pramfrost:hand_warmer"
+ }
+}

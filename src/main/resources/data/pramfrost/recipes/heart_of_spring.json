@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "DED",
+  "ELE",
+  "DED"
+ ],
+ "key": {
+  "D": {
+   "item": "minecraft:diamond"
+  },
+  "E": {
+   "item": "pramfrost:ember_block"
+  },
+  "L": {
+   "item": "pramfrost:crystal_lamp"
+  }
+ },
+ "result": {
+  "item": "pramfrost:heart_of_spring"
+ }
+}

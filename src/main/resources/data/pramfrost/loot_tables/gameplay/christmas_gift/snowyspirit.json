@@ -1,0 +1,30 @@
+{
+ "type": "minecraft:gift",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "snowyspirit:gingerbread_cookie",
+     "weight": 15,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 2,
+        "max": 4
+       }
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "snowyspirit:eggnog",
+     "weight": 6
+    }
+   ]
+  }
+ ]
+}

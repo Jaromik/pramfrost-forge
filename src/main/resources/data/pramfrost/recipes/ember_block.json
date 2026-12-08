@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "EEE",
+  "EEE",
+  "EEE"
+ ],
+ "key": {
+  "E": {
+   "item": "pramfrost:ember_shard"
+  }
+ },
+ "result": {
+  "item": "pramfrost:ember_block"
+ }
+}

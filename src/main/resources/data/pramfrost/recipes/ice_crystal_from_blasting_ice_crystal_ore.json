@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:blasting",
+ "category": "misc",
+ "ingredient": {
+  "item": "pramfrost:ice_crystal_ore"
+ },
+ "result": "pramfrost:ice_crystal",
+ "experience": 0.7,
+ "cookingtime": 100
+}

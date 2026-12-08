@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "CC",
+  "CC"
+ ],
+ "key": {
+  "C": {
+   "item": "pramfrost:ice_crystal"
+  }
+ },
+ "result": {
+  "item": "pramfrost:ice_crystal_block"
+ }
+}

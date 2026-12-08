@@ -1,0 +1,28 @@
+{
+ "parent": "pramfrost:root",
+ "display": {
+  "icon": {
+   "item": "pramfrost:heart_of_spring"
+  },
+  "title": {
+   "translate": "advancements.pramfrost.spring_in_winter.title"
+  },
+  "description": {
+   "translate": "advancements.pramfrost.spring_in_winter.description"
+  },
+  "frame": "challenge",
+  "show_toast": true,
+  "announce_to_chat": true,
+  "hidden": false
+ },
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "done"
+  ]
+ ]
+}

@@ -1,0 +1,8 @@
+{
+  "required": false,
+  "package": "cz.pramcraft.pramfrost.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "minVersion": "0.8",
+  "mixins": ["HoarfrostClimateMixin"],
+  "injectors": { "defaultRequire": 0 }
+}

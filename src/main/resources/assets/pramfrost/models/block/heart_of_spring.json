@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/cube_bottom_top",
+ "textures": {
+  "side": "pramfrost:block/heart_of_spring_side",
+  "top": "pramfrost:block/heart_of_spring_top",
+  "bottom": "pramfrost:block/heart_of_spring_bottom"
+ }
+}

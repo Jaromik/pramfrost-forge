@@ -1,0 +1,12 @@
+{
+ "block": {
+  "blocks": [
+   "pramfrost:ember_lantern"
+  ]
+ },
+ "temperature": 6,
+ "range": 3,
+ "units": "f",
+ "max_effect": 12,
+ "fade": true
+}

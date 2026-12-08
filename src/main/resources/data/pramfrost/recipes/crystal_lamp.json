@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " C ",
+  "CTC",
+  " C "
+ ],
+ "key": {
+  "C": {
+   "item": "pramfrost:ice_crystal"
+  },
+  "T": {
+   "item": "minecraft:torch"
+  }
+ },
+ "result": {
+  "item": "pramfrost:crystal_lamp"
+ }
+}

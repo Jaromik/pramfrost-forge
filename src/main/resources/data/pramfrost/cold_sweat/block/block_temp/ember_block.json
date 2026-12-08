@@ -1,0 +1,12 @@
+{
+ "block": {
+  "blocks": [
+   "pramfrost:ember_block"
+  ]
+ },
+ "temperature": 8,
+ "range": 3,
+ "units": "f",
+ "max_effect": 20,
+ "fade": true
+}

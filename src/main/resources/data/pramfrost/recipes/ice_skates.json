@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "C C",
+  "IBI"
+ ],
+ "key": {
+  "C": {
+   "item": "pramfrost:ice_crystal"
+  },
+  "I": {
+   "item": "minecraft:iron_ingot"
+  },
+  "B": {
+   "item": "minecraft:leather_boots"
+  }
+ },
+ "result": {
+  "item": "pramfrost:ice_skates"
+ }
+}

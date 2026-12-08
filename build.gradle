@@ -1,0 +1,48 @@
+plugins {
+    id 'eclipse'
+    id 'net.minecraftforge.gradle' version '[6.0.16,6.2)'
+}
+
+version = "${minecraft_version}-${mod_version}"
+group = 'cz.pramcraft.pramfrost'
+base { archivesName = 'pramfrost-forge' }
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+minecraft {
+    mappings channel: 'official', version: minecraft_version
+    copyIdeResources = true
+    runs {
+        client { workingDirectory project.file('run'); args '-mixin.config=pramfrost.mixins.json' }
+        server { workingDirectory project.file('run'); args '--nogui', '-mixin.config=pramfrost.mixins.json' }
+    }
+}
+
+repositories {}
+
+dependencies {
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+}
+
+tasks.named('processResources', ProcessResources) {
+    var props = [mod_version: mod_version]
+    inputs.properties props
+    filesMatching(['META-INF/mods.toml']) { expand props }
+}
+
+tasks.named('jar', Jar) {
+    manifest {
+        attributes([
+            'Specification-Title'   : 'pramfrost',
+            'Specification-Vendor'  : 'pRAMcraft',
+            'Specification-Version' : '1',
+            'Implementation-Title'  : 'pRAMfrost',
+            'Implementation-Version': mod_version,
+            'Implementation-Vendor' : 'pRAMcraft',
+            'MixinConfigs'          : 'pramfrost.mixins.json'
+        ])
+    }
+    finalizedBy 'reobfJar'
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

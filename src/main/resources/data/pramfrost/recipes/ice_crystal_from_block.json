@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "pramfrost:ice_crystal_block"
+  }
+ ],
+ "result": {
+  "item": "pramfrost:ice_crystal",
+  "count": 4
+ }
+}

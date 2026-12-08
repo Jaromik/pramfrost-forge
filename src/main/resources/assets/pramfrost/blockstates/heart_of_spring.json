@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "active=false": {
+   "model": "pramfrost:block/heart_of_spring"
+  },
+  "active=true": {
+   "model": "pramfrost:block/heart_of_spring_active"
+  }
+ }
+}

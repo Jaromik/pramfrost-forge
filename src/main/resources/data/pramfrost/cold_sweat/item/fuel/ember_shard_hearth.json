@@ -1,0 +1,9 @@
+{
+ "type": "hearth",
+ "fuel": 80,
+ "item": {
+  "items": [
+   "pramfrost:ember_shard"
+  ]
+ }
+}
